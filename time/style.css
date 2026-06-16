@@ -1,0 +1,17 @@
+@charset "utf-8";
+table{
+    border: 3px solid #7b5544
+}
+th,td{
+    border: 1px solid   #7b5544
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th,td{
+  padding: 2px;  
+  width: 70px;
+  height: 40px;
+}
